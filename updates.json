@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-16T22:04:39.433298+00:00",
+  "generated_at": "2026-12-17T04:58:38.303092+00:00",
   "items": [
+    {
+      "title": "Counter-Strike 2 Update",
+      "body": "Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA! All stickers in the Major Shop are now on sale. Cache. Fixed a pixel gap on ammo crates in Bombsite AMirage:. Fixed a pixel gap and bullet penetration in Bombsite AInferno Adjusted map visibility to prevent disappearing geometry. Added grenade clips underneath manhole cover. Added the next collection of service medals that will become available starting January 1, 2027. Stability improvements",
+      "date": "16.12.2026",
+      "url": "https://store.steampowered.com/news/app/730",
+      "tag": "CS2 Update"
+    },
+    {
+      "title": "FURIA, Champions of Singapore",
+      "body": "{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc. jpg For the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization's first Major Championship. FURIA would take the first two maps in the best of five series, winning 13: 5 and 13: 7 on Dust II and Ancient. Natus Vincere battled back on Inferno, winning 13: 8, but FURIA were too much on Cache, winning 13: 4 to take the series 3-1. Celebrate FURIA’s Major victory with Champions stickers, now available in-game. And with the Major coming to a close, all PGL Singapore Major",
+      "date": "16.12.2026",
+      "url": "https://store.steampowered.com/news/app/730",
+      "tag": "CS2 Update"
+    },
     {
       "title": "The PGL Singapore Major Grand Finals",
       "body": "{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048. png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13: 2, and booked their ticket to Championship Sunday by finishing off the series 13: 9 on Dust II. On the other side of the bracket, Natus Vincere have been undefeated in the Playoffs, defeating FUT and G2 Esports 2-0 in the Quarters and Semis. In the Semifinals, Natus Vincere took Mirage 13: 9 and punched their ticket to the Grand",
@@ -19,20 +33,6 @@
       "title": "Counter-Strike 2 Update",
       "body": "Cobblestone. Fixed a spot in princess tower where the bomb could be thrown out of reach. Fixed some bad wall bang locations Fixes for smoother player movement throughout the level. Fixed some bad boosts and walkable ledges. Fixed a location at B where grenades could fall through the world. Fixed various gaps in the world. Fixed third-person silent reload animations to play at correct speed Various stability improvements",
       "date": "23.11.2026",
-      "url": "https://store.steampowered.com/news/app/730",
-      "tag": "CS2 Update"
-    },
-    {
-      "title": "Counter-Strike 2 Update",
-      "body": "Cobblestone. Fixed some walkable ledges in long AFixed map issue that was loading an empty skybox. Fixed an audio blocker issue by mid/AAdded a grenade clip to assault van bumper. Fixed various gaps in the world Inferno. Fixed grenade and Molotov exploit spot from church to dark on bombsite B.. Updated slow reload animation for the AWPOptimized ground burn decals under smoke on very high graphics settings. Players in Switzerland will have an X-Ray Scanner tab in their Inventory. For those players, containers can only be opened via X-Ray Scanner. The X-Ray Scanner will come preloaded with a one-time exclusive non-tradable \"Genuine P250 | X-Ray\", which must be claimed before using the X-Ray",
-      "date": "19.11.2026",
-      "url": "https://store.steampowered.com/news/app/730",
-      "tag": "CS2 Update"
-    },
-    {
-      "title": "Counter-Strike 2 Update",
-      "body": "The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more. Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends. Added Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking. Removed Boulder, Fachwerk, and Shelter from official matchmaking pool. Added 8 new music kits from Monstercat. Fixed head dipping too low at",
-      "date": "17.11.2026",
       "url": "https://store.steampowered.com/news/app/730",
       "tag": "CS2 Update"
     }
